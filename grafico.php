@@ -29,43 +29,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <html>
 <head>
     <title>Reloj Espejo</title>
-    <style>
-        body {
-            font-family: Arial;
-            background-color: #f2f2f2;
-        }
-
-        .contenedor {
-            width: 300px;
-            margin: 100px auto;
-            padding: 20px;
-            background-color: #4CAF50;
-            border-radius: 10px;
-            color: white;
-            text-align: center;
-        }
-
-        input[type="number"], input[type="text"] {
-            width: 80%;
-            padding: 5px;
-            margin: 5px;
-            border-radius: 5px;
-            border: none;
-            text-align: center;
-        }
-
-        input[type="submit"] {
-            padding: 8px 15px;
-            background-color: white;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-        }
-
-        .resultado {
-            margin-top: 15px;
-        }
-    </style>
+   <link rel="stylesheet" href="reloj.css">
 </head>
 <body>
 
